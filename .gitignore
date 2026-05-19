@@ -1,0 +1,18 @@
+# Dépendances Node
+frontend/node_modules/
+frontend/dist/
+
+# Variables d'environnement (contient l'IP locale)
+frontend/.env
+
+# Python
+backend/__pycache__/
+backend/*.pyc
+*.pyc
+
+# Base de données locale
+backend/librairie.db
+
+# OS
+.DS_Store
+Thumbs.db

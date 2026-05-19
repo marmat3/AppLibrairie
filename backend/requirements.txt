@@ -1,0 +1,5 @@
+flask
+flask-cors
+Pillow
+# ultralytics   # Décommenter quand YOLO est intégré
+# easyocr       # Décommenter quand OCR est intégré
